@@ -8,5 +8,5 @@ Publicado com GitHub Pages: https://jefersonsouza-star.github.io/poly-ehlke/
 
 - Textos e layout: `index.html`
 - Imagens: pasta `assets/`
-- Para onde levam os botões "Comprar": altere `LINK_COMPRA` no final do `index.html`
-  (hoje abre uma conversa no Instagram @polyehlke; dá para trocar por WhatsApp ou link de pagamento).
+- Para onde levam os botões "Compre agora": altere `LINK_COMPRA` no final do `index.html`
+  (hoje leva para a página do produto na loja oficial polyehlke.com.br). O preço exibido fica no bloco "preco" do `index.html`.

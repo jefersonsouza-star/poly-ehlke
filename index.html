@@ -111,6 +111,12 @@
   .produto li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:7px;border-left:2px solid var(--preto);border-bottom:2px solid var(--preto);transform:rotate(-45deg)}
   .produto .vol{display:inline-block;font-size:13px;font-weight:500;background:var(--cinza);border-radius:6px;padding:4px 10px;margin-bottom:14px}
   .produto .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .preco{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 6px}
+  .preco .de{width:100%;font-size:13px;color:var(--suave);text-decoration:line-through}
+  .preco .por{font-size:16px;color:var(--preto)}
+  .preco .por strong{font-size:26px;font-weight:700}
+  .preco .parc{font-size:13px;color:var(--suave)}
+  .produto p.kits{font-size:13px;color:var(--suave);margin-bottom:22px}
   @media (max-width:900px){.produto .wrap{grid-template-columns:1fr;gap:36px}}
 
   /* Sobre / foto */
@@ -261,6 +267,12 @@
           <li>Vegano e não testado em animais</li>
           <li>Registrado na ANVISA</li>
         </ul>
+        <div class="preco">
+          <span class="de">de R$ 149,90</span>
+          <span class="por">por <strong>R$ 117,00</strong></span>
+          <span class="parc">em até 3x de R$ 39,00 sem juros</span>
+        </div>
+        <p class="kits">Na loja também há kits com 2 e 3 unidades, com desconto.</p>
         <div class="acoes">
           <a class="btn js-comprar" href="#comprar">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
@@ -358,7 +370,8 @@
   // Link para onde os botões "Compre agora" levam.
   // Para usar WhatsApp, troque por: "https://wa.me/55DDDNUMERO?text=" + encodeURIComponent("Olá! Quero o Sérum HA+ Poly Ehlke.")
   // Para um link de pagamento (Mercado Pago, loja etc.), cole o link aqui.
-  var LINK_COMPRA = "https://ig.me/m/polyehlke";
+  // Hoje leva para a página do produto na loja oficial. Se o preço mudar na loja, atualize também o bloco "preco" acima.
+  var LINK_COMPRA = "https://polyehlke.com.br/produto/serum-hialuronico/";
 
   document.querySelectorAll('.js-comprar').forEach(function (a) {
     a.href = LINK_COMPRA;
