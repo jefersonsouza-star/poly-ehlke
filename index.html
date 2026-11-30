@@ -6,157 +6,148 @@
 <title>Poly Ehlke | Sérum Ácido Hialurônico HA+</title>
 <meta name="description" content="Sérum Ácido Hialurônico com 3 pesos moleculares. Alto poder de hidratação e preenchedor de linhas finas. 30 ml.">
 <meta property="og:title" content="Poly Ehlke | Sérum Ácido Hialurônico HA+">
-<meta property="og:description" content="Revitalize sua pele, redescubra sua essência. Sérum com 3 pesos moleculares de ácido hialurônico.">
-<meta property="og:image" content="assets/poly-frasco.jpg">
-<meta name="theme-color" content="#1d2333">
+<meta property="og:description" content="Pele hidratada, firme e radiante. Sérum com 3 pesos moleculares de ácido hialurônico.">
+<meta property="og:image" content="assets/poly-caixa.jpg">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/logo-preto.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --rosa:#dc9caa;        /* Pantone 507 C (rótulo) */
-    --rosa-claro:#f4dde2;
-    --rosa-fundo:#fbf3f4;
-    --marinho:#1d2333;     /* azul-marinho da caixa */
+    --preto:#000;
     --tinta:#1d1d1d;
-    --texto:#3b3b42;
-    --suave:#6d6a73;
-    --branco:#ffffff;
-    --serif:"Cormorant Garamond", Georgia, serif;
-    --sans:"Jost", "Segoe UI", system-ui, sans-serif;
-    --raio:18px;
-    --max:1160px;
+    --texto:#333;
+    --suave:#666;
+    --cinza:#f5f5f5;
+    --linha:#e6e6e6;
+    --rosa:#dc9caa;
+    --branco:#fff;
+    --max:1140px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:var(--sans);font-weight:300;color:var(--texto);background:var(--branco);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  body{font-family:"Roboto",system-ui,sans-serif;color:var(--texto);background:var(--branco);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
   img{display:block;max-width:100%;height:auto}
   a{color:inherit}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-  h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--tinta);line-height:1.1}
-  .kicker{font-family:var(--sans);font-size:.78rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--rosa)}
-  .btn{display:inline-flex;align-items:center;gap:.6em;font-family:var(--sans);font-weight:500;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:1em 1.9em;border-radius:999px;transition:transform .2s, background .2s, color .2s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-escuro{background:var(--marinho);color:var(--branco)}
-  .btn-escuro:hover{background:#2d3550}
-  .btn-rosa{background:var(--rosa);color:var(--tinta)}
-  .btn-rosa:hover{background:#e6b1bc}
-  .btn-linha{border:1px solid currentColor;color:var(--tinta)}
-  .btn svg{width:1.15em;height:1.15em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  h1,h2,h3{color:var(--preto);font-weight:600;line-height:1.2}
+  h2{font-size:32px}
+  h3{font-size:17px}
+  p{color:var(--preto);font-weight:400}
+  section{padding:80px 0}
+  .cinza{background:var(--cinza)}
+  .centro{text-align:center}
+  .sub{margin-top:10px;font-size:15px;color:var(--texto)}
+
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--preto);color:var(--branco);text-decoration:none;font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.02em;padding:13px 26px;border-radius:10px;transition:background .2s, transform .2s}
+  .btn:hover{background:#333;transform:translateY(-1px)}
+  .btn svg{width:16px;height:16px}
+  .btn-claro{background:transparent;color:var(--preto);border:1px solid var(--preto)}
+  .btn-claro:hover{background:var(--preto);color:var(--branco)}
 
   /* Cabeçalho */
-  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #f0e6e8}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .nav img{height:52px;width:auto}
-  .nav ul{display:flex;gap:2rem;list-style:none}
-  .nav ul a{text-decoration:none;font-size:.9rem;letter-spacing:.06em;color:var(--texto)}
-  .nav ul a:hover{color:var(--tinta)}
-  .nav .btn{padding:.75em 1.4em;font-size:.82rem}
-  @media (max-width:860px){.nav ul{display:none}}
+  header{position:sticky;top:0;z-index:20;background:var(--branco);border-bottom:1px solid var(--linha)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
+  .nav img{height:58px;width:auto}
+  .nav ul{display:flex;align-items:center;gap:34px;list-style:none}
+  .nav ul a{text-decoration:none;font-size:13px;font-weight:500;text-transform:uppercase;color:var(--tinta)}
+  .nav ul a:hover{opacity:.6}
+  .nav .btn{padding:11px 20px;font-size:13px}
+  @media (max-width:900px){.nav ul{display:none}.nav{height:70px}.nav img{height:48px}}
 
   /* Hero */
-  .hero{background:linear-gradient(180deg,var(--rosa-fundo),#fff 85%);overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:72px}
-  .hero h1{font-size:clamp(2.6rem,5.4vw,4.4rem);margin:18px 0 22px}
-  .hero h1 em{font-style:italic;color:#b9748a}
-  .hero p.lead{font-size:1.15rem;max-width:34em;color:var(--texto)}
-  .hero .acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-  .selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-  .selo{font-size:.8rem;font-weight:400;letter-spacing:.04em;padding:.45em 1em;border-radius:999px;background:var(--branco);border:1px solid var(--rosa-claro);color:var(--texto)}
-  .hero-foto{position:relative;width:100%;max-width:440px;justify-self:end}
-  .hero-foto img{border-radius:220px 220px var(--raio) var(--raio);aspect-ratio:4/5;max-height:72vh;object-fit:cover;object-position:50% 68%;width:100%;box-shadow:0 30px 60px -30px rgba(29,35,51,.45)}
-  .hero-foto .tag{position:absolute;left:-22px;bottom:40px;background:var(--marinho);color:var(--branco);padding:16px 22px;border-radius:14px;font-family:var(--serif);font-size:2.4rem;line-height:1}
-  .hero-foto .tag small{display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.75;margin-top:6px}
-  @media (max-width:860px){
-    .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:40px;padding-bottom:64px}
-    .hero-foto{max-width:420px;margin:0 auto;justify-self:center}
-    .hero-foto .tag{display:none}
+  .hero{padding:0;background:radial-gradient(ellipse at 80% 30%,#fff 0%,#f1f1f1 55%,#e9e9e9 100%);overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:40px;min-height:560px}
+  .hero h1{font-size:clamp(30px,3.6vw,42px);font-weight:600;max-width:12em}
+  .hero p{margin:16px 0 28px;font-size:16px;max-width:30em;color:var(--texto)}
+  .hero .foto{align-self:end}
+  .hero .foto img{width:100%;border-radius:18px 18px 0 0;aspect-ratio:1456/1080;object-fit:cover}
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:48px;gap:32px}
   }
 
-  section{padding:96px 0}
-  .titulo-sec{max-width:640px;margin-bottom:52px}
-  .titulo-sec h2{font-size:clamp(2.1rem,4vw,3.1rem);margin-top:12px}
-  .titulo-sec p{margin-top:16px;color:var(--suave)}
-  .centro{text-align:center;margin-left:auto;margin-right:auto}
-
-  /* 3 pesos moleculares */
-  .pesos{background:var(--marinho);color:#d9dbe3}
-  .pesos h2,.pesos h3{color:var(--branco)}
-  .pesos .titulo-sec p{color:#aeb2c0}
-  .camadas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .camada{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--raio);padding:30px 28px 32px}
-  .prof{display:flex;flex-direction:column;gap:5px;margin-bottom:26px}
-  .prof span{height:8px;border-radius:4px;background:rgba(255,255,255,.12)}
-  .prof span.on{background:var(--rosa)}
-  .camada .num{font-family:var(--serif);font-size:3rem;color:var(--rosa);line-height:1}
-  .camada h3{font-size:1.6rem;margin:10px 0 4px}
-  .camada .peso{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#aeb2c0;margin-bottom:14px}
-  @media (max-width:860px){.camadas{grid-template-columns:1fr}}
-
   /* Benefícios */
-  .beneficios .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
-  .beneficios img{border-radius:var(--raio);aspect-ratio:3/4;object-fit:cover;width:100%}
-  .lista{list-style:none;display:grid;gap:22px;margin-top:8px}
-  .lista li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
-  .lista .ico{width:44px;height:44px;border-radius:50%;background:var(--rosa-claro);display:grid;place-items:center;color:#a35d73}
-  .lista .ico svg{width:20px;height:20px}
-  .lista strong{display:block;font-weight:500;color:var(--tinta);font-size:1.05rem}
-  .lista span{color:var(--suave);font-size:.98rem}
-  @media (max-width:860px){.beneficios .wrap{grid-template-columns:1fr;gap:40px}.beneficios img{max-width:440px;margin:0 auto}}
+  .beneficios .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .moldura{position:relative;padding:0 0 28px 28px}
+  .moldura::before{content:"";position:absolute;left:0;bottom:0;width:calc(100% - 28px);height:calc(100% - 28px);border:1.5px solid var(--preto);border-radius:260px 260px 40px 40px}
+  .moldura img{position:relative;border-radius:260px 260px 40px 40px;aspect-ratio:3/4;object-fit:cover;width:100%}
+  .selo-vegano{position:absolute;right:-6px;bottom:6px;width:96px;height:96px;border-radius:50%;background:var(--branco);border:1.5px solid var(--preto);display:grid;place-items:center;text-align:center;font-size:11px;font-weight:600;text-transform:uppercase;line-height:1.25;color:var(--preto)}
+  .lista-ben h2{margin-bottom:22px}
+  .item{margin-bottom:22px}
+  .item h3{margin-bottom:6px}
+  .item p{font-size:15px;color:var(--texto)}
+  @media (max-width:900px){.beneficios .wrap{grid-template-columns:1fr;gap:44px}.moldura{max-width:420px;margin:0 auto}}
 
-  /* Faixa com foto */
-  .faixa{padding:0;background:var(--rosa-fundo)}
-  .faixa .wrap{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:56px;padding-top:80px;padding-bottom:80px}
-  .faixa img{border-radius:var(--raio);width:100%;aspect-ratio:1456/1080;object-fit:cover}
-  .faixa blockquote{font-family:var(--serif);font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.2;color:var(--tinta)}
-  .faixa blockquote em{color:#b9748a}
-  .faixa p{margin-top:20px;color:var(--suave)}
-  @media (max-width:860px){.faixa .wrap{grid-template-columns:1fr;gap:36px;padding-top:56px;padding-bottom:56px}}
+  /* Como usar */
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+  .passo{background:var(--branco);border-radius:14px;padding:30px 26px;text-align:left}
+  .passo .n{width:38px;height:38px;border-radius:50%;background:var(--preto);color:var(--branco);display:grid;place-items:center;font-weight:600;margin-bottom:16px}
+  .passo h3{margin-bottom:6px}
+  .passo p{font-size:15px;color:var(--texto)}
+  .aviso{margin:28px auto 0;max-width:640px;font-size:15px;color:var(--texto)}
+  .aviso strong{color:var(--preto);font-weight:600}
+  @media (max-width:900px){.passos{grid-template-columns:1fr}}
 
-  /* Modo de uso */
-  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:passo}
-  .passo{border-top:1px solid var(--rosa);padding-top:24px}
-  .passo::before{counter-increment:passo;content:"0" counter(passo);font-family:var(--serif);font-size:2.6rem;color:var(--rosa);display:block;line-height:1;margin-bottom:12px}
-  .passo h3{font-size:1.5rem;margin-bottom:8px}
-  .passo p{color:var(--suave);font-size:.98rem}
-  .dica{margin-top:40px;padding:20px 24px;border-radius:14px;background:var(--rosa-fundo);font-size:.95rem}
-  .dica strong{font-weight:500;color:var(--tinta)}
-  @media (max-width:860px){.passos{grid-template-columns:1fr}}
+  /* 3 pesos */
+  .pesos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+  .peso{border:1px solid var(--linha);border-radius:14px;padding:30px 26px}
+  .barras{display:flex;gap:6px;margin-bottom:18px}
+  .barras span{flex:1;height:6px;border-radius:3px;background:var(--linha)}
+  .barras span.on{background:var(--rosa)}
+  .peso small{display:block;font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--suave);margin-bottom:6px}
+  .peso h3{margin-bottom:8px;font-size:19px}
+  .peso p{font-size:15px;color:var(--texto)}
+  @media (max-width:900px){.pesos{grid-template-columns:1fr}}
 
-  /* Detalhes (acordeão) */
-  .detalhes{background:#faf8f8}
-  .acordeao{max-width:820px;margin:0 auto}
-  details{border-bottom:1px solid #e9dfe1;padding:6px 0}
-  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-family:var(--serif);font-size:1.5rem;color:var(--tinta)}
+  /* Produto */
+  .produto .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .produto .img{position:relative;background:var(--cinza);border-radius:18px;overflow:hidden}
+  .produto .img img{aspect-ratio:1/1;object-fit:cover;object-position:50% 72%;width:100%}
+  .produto h2{font-size:28px;margin-bottom:16px}
+  .produto p{font-size:15px;color:var(--texto);margin-bottom:14px}
+  .produto ul{list-style:none;margin:6px 0 26px;display:grid;gap:8px}
+  .produto li{font-size:15px;padding-left:24px;position:relative}
+  .produto li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:7px;border-left:2px solid var(--preto);border-bottom:2px solid var(--preto);transform:rotate(-45deg)}
+  .produto .vol{display:inline-block;font-size:13px;font-weight:500;background:var(--cinza);border-radius:6px;padding:4px 10px;margin-bottom:14px}
+  .produto .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  @media (max-width:900px){.produto .wrap{grid-template-columns:1fr;gap:36px}}
+
+  /* Sobre / foto */
+  .sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .sobre .painel{background:var(--preto);border-radius:18px;aspect-ratio:4/3;display:grid;place-items:center}
+  .sobre .painel img{width:42%;height:auto}
+  .sobre h2{font-size:26px;margin-bottom:16px}
+  .sobre p{font-size:15px;color:var(--texto);margin-bottom:14px}
+  @media (max-width:900px){.sobre .wrap{grid-template-columns:1fr;gap:36px}.sobre .painel{max-width:480px;width:100%;margin:0 auto}}
+
+  /* Detalhes */
+  .acordeao{max-width:820px;margin:40px auto 0;text-align:left}
+  details{background:var(--branco);border-radius:12px;margin-bottom:12px;padding:0 24px}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:600;font-size:16px;color:var(--preto)}
   summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:1.6rem;color:var(--rosa);transition:transform .2s}
+  summary::after{content:"+";font-size:22px;font-weight:300;transition:transform .2s}
   details[open] summary::after{transform:rotate(45deg)}
-  details .conteudo{padding:0 0 24px;color:var(--suave);font-size:.98rem}
-  details .conteudo p+p{margin-top:12px}
-
-  /* Comprar */
-  .comprar{background:var(--marinho);color:#d9dbe3;text-align:center}
-  .comprar .card{max-width:760px;margin:0 auto;display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center;text-align:left}
-  .comprar img{border-radius:var(--raio);aspect-ratio:3/4;object-fit:cover}
-  .comprar h2{color:var(--branco);font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 10px}
-  .comprar .vol{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:#aeb2c0}
-  .comprar p{margin:14px 0 26px;color:#c4c7d2}
-  .comprar .acoes{display:flex;flex-wrap:wrap;gap:12px}
-  .comprar .btn-linha{color:var(--branco)}
-  @media (max-width:700px){.comprar .card{grid-template-columns:1fr;text-align:center}.comprar img{max-width:220px;margin:0 auto}.comprar .acoes{justify-content:center}}
+  details .conteudo{padding:0 0 22px;font-size:15px;color:var(--texto)}
+  details .conteudo p{color:var(--texto)}
+  details .conteudo p+p{margin-top:10px}
 
   /* Rodapé */
-  footer{background:#151a27;color:#9aa0b1;font-size:.85rem;padding:56px 0 40px}
-  footer .grade{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:40px}
-  footer img{height:70px;width:auto;margin-bottom:16px}
-  footer h4{font-family:var(--sans);font-weight:500;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#d9dbe3;margin-bottom:12px}
+  footer{background:var(--cinza);border-top:1px solid var(--linha)}
+  footer .grade{display:grid;grid-template-columns:.8fr 1fr 1.2fr 1fr;gap:36px;padding:60px 20px 44px}
+  footer img{height:96px;width:auto}
+  footer h4{font-size:17px;font-weight:600;color:var(--preto);margin-bottom:14px}
+  footer ul{list-style:none;display:grid;gap:8px}
+  footer li, footer p{font-size:13px;color:var(--texto)}
   footer a{text-decoration:none}
-  footer a:hover{color:var(--branco)}
-  footer .base{border-top:1px solid rgba(255,255,255,.08);margin-top:40px;padding-top:24px;font-size:.78rem}
-  @media (max-width:860px){footer .grade{grid-template-columns:1fr}}
+  footer a:hover{text-decoration:underline}
+  .barra{background:var(--preto);color:var(--branco);font-size:13px}
+  .barra .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:22px;padding-bottom:22px}
+  .barra strong{font-weight:600}
+  @media (max-width:900px){footer .grade{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){footer .grade{grid-template-columns:1fr}}
 
-  .revela{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
+  .revela{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
   .revela.visivel{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.revela{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
@@ -165,133 +156,139 @@
 
 <header>
   <div class="wrap nav">
-    <a href="#topo" aria-label="Poly Ehlke, início"><img src="assets/logo-preto.png" alt="Poly Ehlke" width="64" height="52"></a>
+    <a href="#topo" aria-label="Poly Ehlke, início"><img src="assets/logo-preto.png" alt="Poly Ehlke" width="71" height="58"></a>
     <ul>
-      <li><a href="#serum">O sérum</a></li>
       <li><a href="#beneficios">Benefícios</a></li>
       <li><a href="#como-usar">Como usar</a></li>
+      <li><a href="#serum">O sérum</a></li>
       <li><a href="#detalhes">Composição</a></li>
     </ul>
-    <a class="btn btn-escuro js-comprar" href="#comprar">Comprar</a>
+    <a class="btn js-comprar" href="#comprar">Compre agora</a>
   </div>
 </header>
 
 <main id="topo">
 
   <!-- HERO -->
-  <section class="hero" style="padding:0">
+  <section class="hero">
     <div class="wrap">
-      <div>
-        <span class="kicker">Sérum Ácido Hialurônico HA+</span>
-        <h1>Revitalize sua pele, <em>redescubra sua essência.</em></h1>
-        <p class="lead">Ácido hialurônico com 3 pesos moleculares, que agem em diferentes camadas da pele. Alto poder de hidratação e preenchimento das linhas finas.</p>
-        <div class="acoes">
-          <a class="btn btn-escuro js-comprar" href="#comprar">Quero o meu</a>
-          <a class="btn btn-linha" href="#serum">Conhecer o sérum</a>
-        </div>
-        <div class="selos">
-          <span class="selo">30 ml</span>
-          <span class="selo">Vegano</span>
-          <span class="selo">Não testado em animais</span>
-          <span class="selo">Registrado na ANVISA</span>
-        </div>
+      <div class="revela">
+        <h1>Pele hidratada, firme e radiante em poucas gotas</h1>
+        <p>Ácido hialurônico com 3 pesos moleculares, que agem em diferentes camadas da pele. Alto poder de hidratação e preenchimento das linhas finas.</p>
+        <a class="btn js-comprar" href="#comprar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          Compre agora
+        </a>
       </div>
-      <div class="hero-foto">
-        <img src="assets/poly-frasco.jpg" alt="Mulher segurando o frasco do Sérum Ácido Hialurônico Poly Ehlke de 30 ml" width="900" height="1599">
-        <div class="tag">HA+<small>3 pesos moleculares</small></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3 PESOS -->
-  <section class="pesos" id="serum">
-    <div class="wrap">
-      <div class="titulo-sec revela">
-        <span class="kicker">Por que 3 pesos moleculares</span>
-        <h2>Três moléculas, três camadas de cuidado.</h2>
-        <p>Cada tamanho de molécula de ácido hialurônico alcança uma profundidade diferente da pele. Juntas, formam um tratamento completo de prevenção do envelhecimento.</p>
-      </div>
-      <div class="camadas">
-        <article class="camada revela">
-          <div class="prof" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
-          <div class="num">01</div>
-          <h3>Hidratação imediata</h3>
-          <div class="peso">Alto peso · 1,3 a 1,8 MDa</div>
-          <p>Age na superfície e é o primeiro efeito que você sente: pele hidratada e macia logo na aplicação.</p>
-        </article>
-        <article class="camada revela">
-          <div class="prof" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span></div>
-          <div class="num">02</div>
-          <h3>Equilíbrio</h3>
-          <div class="peso">Baixo peso molecular</div>
-          <p>Hidrata e ajuda a regular a oleosidade da pele, mantendo a função barreira.</p>
-        </article>
-        <article class="camada revela">
-          <div class="prof" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span></div>
-          <div class="num">03</div>
-          <h3>Ação antiage</h3>
-          <div class="peso">Baixíssimo peso molecular</div>
-          <p>Penetra mais fundo, com efeito antiage e de preenchimento de rugas e linhas de expressão.</p>
-        </article>
+      <div class="foto">
+        <img src="assets/poly-caixa.jpg" alt="Mulher sorrindo segurando a caixa do Sérum Ácido Hialurônico Poly Ehlke HA+" width="1400" height="1038">
       </div>
     </div>
   </section>
 
   <!-- BENEFÍCIOS -->
   <section class="beneficios" id="beneficios">
-    <div class="wrap">
-      <img class="revela" src="assets/frasco.jpg" alt="Frasco do sérum Poly Ehlke com válvula pump" width="1000" height="1333" loading="lazy">
-      <div>
-        <div class="titulo-sec revela" style="margin-bottom:34px">
-          <span class="kicker">Benefícios</span>
-          <h2>Pele hidratada, firme e com textura renovada.</h2>
+      <div class="wrap">
+        <div class="moldura revela">
+          <img src="assets/poly-frasco.jpg" alt="Mulher segurando o frasco do sérum Poly Ehlke de 30 ml" width="900" height="1599" loading="lazy" style="object-position:50% 62%">
+          <div class="selo-vegano">Produto<br>vegano<br>&amp;<br>cruelty free</div>
         </div>
-        <ul class="lista">
-          <li class="revela"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><div><strong>Alto poder de hidratação</strong><span>Fixa a umidade na pele e evita a perda de água, mantendo a hidratação natural.</span></div></li>
-          <li class="revela"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8c3 2 5 2 8 0s5-2 8 0M4 14c3 2 5 2 8 0s5-2 8 0"/></svg></span><div><strong>Preenche linhas finas</strong><span>Ajuda a suavizar rugas e linhas de expressão.</span></div></li>
-          <li class="revela"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></span><div><strong>Mais firmeza e sustentação</strong><span>Contribui para a sustentação da pele e ajuda a prevenir a flacidez.</span></div></li>
-          <li class="revela"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.3 2.3 4.7-5"/></svg></span><div><strong>Textura uniforme</strong><span>Melhora a textura e deixa a pele revitalizada.</span></div></li>
-          <li class="revela"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-5-3-8-6.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 4.5-3 8-8 11z"/></svg></span><div><strong>Biocompatível</strong><span>O ácido hialurônico é produzido naturalmente pelo nosso corpo, por isso a pele o reconhece bem.</span></div></li>
-        </ul>
+        <div class="lista-ben">
+          <h2 class="revela">Principais Benefícios</h2>
+          <div class="item revela"><h3>Hidratação profunda e multicamadas</h3><p>Três tamanhos de molécula de ácido hialurônico agem da superfície às camadas mais profundas da pele.</p></div>
+          <div class="item revela"><h3>Preenchimento de linhas finas</h3><p>Ajuda a suavizar rugas e linhas de expressão, com efeito antiage.</p></div>
+          <div class="item revela"><h3>Mais firmeza e sustentação</h3><p>Contribui para a sustentação da pele e ajuda a prevenir a flacidez.</p></div>
+          <div class="item revela"><h3>Textura renovada</h3><p>Melhora a textura e deixa a pele com aspecto revitalizado.</p></div>
+          <div class="item revela"><h3>Hidratação que dura</h3><p>Fixa a umidade na superfície da pele e evita a perda de água.</p></div>
+          <div class="item revela"><h3>Biocompatível</h3><p>O ácido hialurônico é produzido naturalmente pelo nosso corpo, por isso a pele o reconhece bem.</p></div>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- FAIXA -->
-  <section class="faixa">
-    <div class="wrap">
-      <img class="revela" src="assets/poly-caixa.jpg" alt="Mulher sorrindo segurando a caixa do sérum Poly Ehlke HA+" width="1400" height="1038" loading="lazy">
-      <div class="revela">
-        <span class="kicker">Para a pele madura</span>
-        <blockquote style="margin-top:14px">Cuidar da pele em cada fase da vida, com <em>inovação, qualidade e refinamento.</em></blockquote>
-        <p>A Poly Ehlke é especializada em dermocosméticos, com foco especial em quem tem 40 anos ou mais: soluções que previnem os sinais do envelhecimento e cuidam da saúde da pele.</p>
-      </div>
-    </div>
   </section>
 
   <!-- COMO USAR -->
-  <section id="como-usar">
-    <div class="wrap">
-      <div class="titulo-sec revela">
-        <span class="kicker">Modo de usar</span>
-        <h2>Um ritual simples, uma ou duas vezes ao dia.</h2>
-      </div>
+  <section class="cinza" id="como-usar">
+    <div class="wrap centro">
+      <h2 class="revela">Como usar seu Sérum?</h2>
+      <p class="sub revela">Um ritual simples, de uma a duas vezes ao dia.</p>
       <div class="passos">
-        <div class="passo revela"><h3>Limpe</h3><p>Comece com a pele limpa e seca.</p></div>
-        <div class="passo revela"><h3>Aplique</h3><p>Espalhe o sérum em todo o rosto, no colo e no pescoço, evitando o contorno dos olhos.</p></div>
-        <div class="passo revela"><h3>Massageie</h3><p>Faça movimentos circulares suaves até a absorção total. Não enxágue.</p></div>
+        <div class="passo revela"><div class="n">1</div><h3>Limpe</h3><p>Comece com a pele limpa e seca.</p></div>
+        <div class="passo revela"><div class="n">2</div><h3>Aplique</h3><p>Espalhe o sérum em todo o rosto, no colo e no pescoço, evitando o contorno dos olhos.</p></div>
+        <div class="passo revela"><div class="n">3</div><h3>Massageie</h3><p>Faça movimentos circulares suaves até a absorção total. Não enxágue.</p></div>
       </div>
-      <div class="dica revela"><strong>De dia:</strong> sempre aplique protetor solar depois do sérum.</div>
+      <p class="aviso revela"><strong>Durante o dia:</strong> sempre aplique protetor solar depois do sérum.</p>
+    </div>
+  </section>
+
+  <!-- 3 PESOS -->
+  <section id="serum">
+    <div class="wrap centro">
+      <h2 class="revela">3 pesos moleculares, 3 camadas de cuidado</h2>
+      <p class="sub revela">Cada molécula alcança uma profundidade diferente da pele.</p>
+      <div class="pesos" style="text-align:left">
+        <div class="peso revela">
+          <div class="barras" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+          <small>Alto peso · 1,3 a 1,8 MDa</small>
+          <h3>Hidratação imediata</h3>
+          <p>Age na superfície e é o primeiro efeito que você sente: pele hidratada e macia logo na aplicação.</p>
+        </div>
+        <div class="peso revela">
+          <div class="barras" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span></div>
+          <small>Baixo peso molecular</small>
+          <h3>Equilíbrio</h3>
+          <p>Hidrata e ajuda a regular a oleosidade, mantendo a função barreira da pele.</p>
+        </div>
+        <div class="peso revela">
+          <div class="barras" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span></div>
+          <small>Baixíssimo peso molecular</small>
+          <h3>Ação antiage</h3>
+          <p>Penetra mais fundo, com efeito antiage e de preenchimento de rugas e linhas de expressão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTO -->
+  <section class="cinza produto" id="comprar">
+    <div class="wrap">
+      <div class="img revela"><img src="assets/frasco.jpg" alt="Frasco do Sérum Ácido Hialurônico Poly Ehlke, 30 ml" width="1000" height="1333" loading="lazy"></div>
+      <div class="revela">
+        <span class="vol">30 ml · 1.01 oz</span>
+        <h2>Sérum Hialurônico</h2>
+        <p>O Sérum Ácido Hialurônico Poly Ehlke reúne três tipos de moléculas de ácido hialurônico para hidratar, preencher e reduzir as linhas de expressão.</p>
+        <ul>
+          <li>Alto poder de hidratação</li>
+          <li>Preenchedor de linhas finas</li>
+          <li>Vegano e não testado em animais</li>
+          <li>Registrado na ANVISA</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn js-comprar" href="#comprar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+            Compre agora
+          </a>
+          <a class="btn btn-claro" href="https://www.instagram.com/polyehlke/" target="_blank" rel="noopener">Ver @polyehlke</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre">
+    <div class="wrap">
+      <div class="painel revela"><img src="assets/logo-branco.png" alt="Poly Ehlke" width="240" height="196" loading="lazy"></div>
+      <div class="revela">
+        <h2>Sobre a Poly Ehlke</h2>
+        <p>A Poly Ehlke é especializada em dermocosméticos e oferece soluções avançadas de cuidado com a pele, com foco especial em quem tem 40 anos ou mais.</p>
+        <p>Seja na prevenção dos sinais do envelhecimento ou no tratamento de necessidades específicas, nosso compromisso é com soluções eficazes, feitas para cada fase da vida.</p>
+        <p><strong>Inovação · Qualidade · Cuidado · Refinamento</strong></p>
+      </div>
     </div>
   </section>
 
   <!-- DETALHES -->
-  <section class="detalhes" id="detalhes">
-    <div class="wrap">
-      <div class="titulo-sec centro revela">
-        <span class="kicker">Detalhes do produto</span>
-        <h2>Tudo o que vai no seu frasco.</h2>
-      </div>
+  <section class="cinza" id="detalhes">
+    <div class="wrap centro">
+      <h2 class="revela">Detalhes do produto</h2>
       <div class="acordeao">
         <details open>
           <summary>Composição</summary>
@@ -310,31 +307,10 @@
           <summary>Informações técnicas</summary>
           <div class="conteudo">
             <p>Conteúdo: 30 ml (1.01 oz). Validade: 36 meses a partir da fabricação.</p>
-            <p>Registro ANVISA nº 25351.406744/2024-61. Produto vegano, não testado em animais. Indústria brasileira.</p>
+            <p>Registro ANVISA nº 25351.406744/2024-61. Indústria brasileira.</p>
+            <p>Fabricado por Natuphitus Indústria e Comércio de Cosméticos Ltda, Rod. Vereador Admar Bertolli, 6644, Cachoeira, Almirante Tamandaré, PR. CNPJ 73.697.666/0001-14. Aut. Func. 201928-0.</p>
           </div>
         </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- COMPRAR -->
-  <section class="comprar" id="comprar">
-    <div class="wrap">
-      <div class="card revela">
-        <img src="assets/frasco.jpg" alt="" width="1000" height="1333" loading="lazy">
-        <div>
-          <span class="kicker">Garanta o seu</span>
-          <h2>Sérum Ácido Hialurônico HA+</h2>
-          <div class="vol">30 ml · 3 pesos moleculares</div>
-          <p>Fale com a gente para conferir o valor, as formas de pagamento e o envio.</p>
-          <div class="acoes">
-            <a class="btn btn-rosa js-comprar" href="#comprar" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-              Comprar pelo Instagram
-            </a>
-            <a class="btn btn-linha" href="https://www.instagram.com/polyehlke/" target="_blank" rel="noopener">Ver @polyehlke</a>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -342,30 +318,46 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="grade">
-      <div>
-        <img src="assets/logo-branco.png" alt="Poly Ehlke" width="86" height="70" loading="lazy">
-        <p>Dermocosméticos para cuidar da pele em cada fase da vida.</p>
-      </div>
-      <div>
-        <h4>Fabricado por</h4>
-        <p>Natuphitus Indústria e Comércio de Cosméticos Ltda<br>Rod. Vereador Admar Bertolli, 6644, Cachoeira, Almirante Tamandaré, PR<br>CNPJ 73.697.666/0001-14 · Aut. Func. 201928-0<br>Registro ANVISA nº 25351.406744/2024-61</p>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <p><a href="https://www.instagram.com/polyehlke/" target="_blank" rel="noopener">Instagram @polyehlke</a><br>SAC: +55 (41) 99863-7976</p>
-      </div>
+  <div class="wrap grade" style="padding-left:20px;padding-right:20px">
+    <div><img src="assets/logo-preto.png" alt="Poly Ehlke" width="117" height="96" loading="lazy"></div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#como-usar">Como usar</a></li>
+        <li><a href="#serum">O sérum</a></li>
+        <li><a class="js-comprar" href="#comprar">Compre agora</a></li>
+      </ul>
     </div>
-    <div class="base">© <span id="ano">2026</span> Poly Ehlke. Todos os direitos reservados.</div>
+    <div>
+      <h4>Atendimento</h4>
+      <ul>
+        <li>SAC: +55 (41) 99863-7976</li>
+        <li><a href="https://www.instagram.com/polyehlke/" target="_blank" rel="noopener">Instagram @polyehlke</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Selos</h4>
+      <ul>
+        <li>Produto vegano</li>
+        <li>Não testado em animais</li>
+        <li>Registro ANVISA 25351.406744/2024-61</li>
+      </ul>
+    </div>
+  </div>
+  <div class="barra">
+    <div class="wrap">
+      <span>© <span id="ano">2026</span> <strong>Poly Ehlke</strong>. Todos os direitos reservados.</span>
+      <span>Sérum Ácido Hialurônico HA+</span>
+    </div>
   </div>
 </footer>
 
 <script>
   // ===== CONFIGURAÇÃO =====
-  // Link para onde os botões "Comprar" levam.
+  // Link para onde os botões "Compre agora" levam.
   // Para usar WhatsApp, troque por: "https://wa.me/55DDDNUMERO?text=" + encodeURIComponent("Olá! Quero o Sérum HA+ Poly Ehlke.")
-  // Para um link de pagamento (Mercado Pago, etc.), cole o link aqui.
+  // Para um link de pagamento (Mercado Pago, loja etc.), cole o link aqui.
   var LINK_COMPRA = "https://ig.me/m/polyehlke";
 
   document.querySelectorAll('.js-comprar').forEach(function (a) {
@@ -375,12 +367,11 @@
   });
   document.getElementById('ano').textContent = new Date().getFullYear();
 
-  // Animação suave ao rolar
   var els = document.querySelectorAll('.revela');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     els.forEach(function (el) { io.observe(el); });
   } else {
     els.forEach(function (el) { el.classList.add('visivel'); });
